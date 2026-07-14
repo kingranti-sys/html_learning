@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url(images/christopher-gower-m_HRfLhgABo-unsplash.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }
+
+.navbar {
+ background-color: #fff;
+ box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ border-radius: 15px;
+}
+
+.navbar ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar .profile img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+     }
+
+.navbar li {
+   display: flex;
+   align-items: center;
+}
+
+.navbar a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 25px;
+    text-decoration: none;
+    color: #000;
+    transition: 3s;
+}
+
+.navbar ul li a:hover {
+    background-color: #f0f0f0;
+    border-radius: 20px;
+}
+
+.navbar .profile img:hover {
+    transform: scale(1.2);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+ /* Responsine navbar */
+
+ @media (max-width: 768px) {
+   .navbar {
+    flex-wrap: wrap;
+   }
+
+   .menu-btn {
+    display: block;
+   }
+
+   .navbar ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    gap: 15px;
+   }
+
+   .navbar ul.active {
+    display: flex;
+   }
+ }

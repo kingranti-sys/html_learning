@@ -1,0 +1,257 @@
+* {
+margin: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+position: relative;
+}
+
+
+header
+ {
+    width: 100%;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 20%;
+    height: 100vh;
+    margin-left: 5%;
+    align-items: center;
+    position: fixed;
+}
+
+.sidebar-links li:last-child img {
+width: 40px;
+height: 40px;
+border-radius: 50%;
+}
+
+.fa-x-twitter {
+color: black;
+margin-bottom: 20px;
+}
+
+.sidebar-links img {
+    width: 25px;
+    height: 25px;
+}
+
+.sidebar-links {
+    list-style: none;
+    padding:0%;
+    color: black;
+    column-gap: 3rem;
+}
+
+.sidebar-links li {
+    margin-bottom: 30px;
+}
+
+.content {
+width: 80%;
+height: 100vh;
+display: flex;
+margin-left: 10%;
+padding-top: 1rem;
+}
+
+.box-one {
+ width: 170px;
+ height: 100vh;
+ margin-left: 3rem;
+}
+
+.box-one .box-oneintro {
+    width: 200px;
+    height: 1.5rem;
+    display: flex;
+    gap: 70px;
+    margin-left: 50%;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.box-onetop {
+width: 200px;
+height: 3rem;
+margin-bottom: 2rem;
+}
+
+.box-onetop .box-onetopimg {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.box-onetoplinks ul {
+    list-style: none;
+    display: flex;
+    margin-top: 1.5rem;
+    gap: 1rem;
+    margin-left: 0%;
+    align-items: center;
+}
+
+.box-onetop img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.box-onetoplinks img{
+    width: 20px;
+    height: 20px;
+}
+
+.box-onetoplinks button {
+    width: 3rem;
+    height: 2rem;
+    font-weight: 400;
+    border-radius: 20px;
+    border: none;
+    background-color: #bbb8b89e;
+    font-size: medium;
+}
+
+.box-onebody .box-onebodytop .icon-one img {
+width: 50px;
+height: 50px;
+border-radius: 50%;
+}
+
+input {
+border: none;
+}
+
+.box-one .box-onebody {
+    width: 200px;
+    height: 50vh;
+    margin-top: 2rem;
+}
+
+.box-onebody .icon-two {
+    list-style: none;
+    display: flex;
+}
+
+.box-onebody .icon-two ul {
+    list-style: none;
+    display: flex;
+    margin-left: 30px;
+}
+
+.box-onebody .box-onebodytop .icon-two img {
+    width: 20px;
+    height: 20px;
+}
+
+.box-onebody .icon-two .ul img{
+width: 40px;
+height: 40px;
+border-radius: 500%;
+}
+
+.box-onebody .title {
+    display: flex;
+    gap: 10px;
+}
+
+.box-onebody .title .username{
+font-weight: 750;
+text-decoration: none;
+}
+
+.box-onebody .title .fa-heart {
+    color: red;
+}
+
+.box-onebody .title .fa-certificate {
+    color: rgb(44, 161, 233);
+}
+.box-onebody .box-onebodytop .box-onebodytext p {
+    width: 400px;
+    height: 300px;
+    margin-left: 07%;
+}
+
+.box-onebody .box-onebodytop .box-onebodytext .showmore {
+ color: rgb(44, 161, 233);   
+ padding-top: 10px;
+}
+
+.box-onebottom ul {
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 20rem;
+}
+
+.box-two {
+    width: 200px;
+    height: 100vh;
+    margin-left: 300%;
+    padding-bottom: 5rem;
+}
+
+.box-twotop .h1 .text {
+    width: 80%;
+    height: 40px;
+}
+
+.register .register-button button {
+    border: none;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background-color: rgb(44, 161, 233); 
+    color: #fff;
+    font-weight: 400;
+}
+
+.box-twobody .live-one .live-onebody button {
+    width: 8.5rem;
+    height: 2.5rem;
+    padding: 4px;
+    border-radius: 20px;
+    border-color: blue;
+}
+.box-two .box-twobody .live-one img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.box-two .box-twobody .live-two img {
+width: 30px;
+height: 30px;
+border-radius: 50%;
+}
+
+.box-twobody .live-two .h2 img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.box-twobody .live-two .h2 .button .img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.box-twobody .live-two .live-twobody button {
+    width: 6.5rem;
+    height: 2.5rem;
+    padding: 4px;
+    border-radius: 20px;
+    border-color: blue;
+}
+
+.side-bar ul img {
+    width: 20px;
+    height: 20px;
+    border-image: 10px;
+    color: black;
+    
+}
+
